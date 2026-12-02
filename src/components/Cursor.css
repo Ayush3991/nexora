@@ -1,0 +1,61 @@
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2000;
+  pointer-events: none;
+  opacity: 0;
+  border-radius: 50%;
+  transition: opacity 0.3s;
+}
+
+.cursor-visible .cursor-dot,
+.cursor-visible .cursor-ring {
+  opacity: 1;
+}
+
+.cursor-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+}
+
+.cursor-dot.is-hidden {
+  opacity: 0 !important;
+}
+
+.cursor-ring {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(237, 238, 240, 0.35);
+  transition: opacity 0.3s, width 0.4s var(--ease-out), height 0.4s var(--ease-out),
+    background-color 0.4s var(--ease-out), border-color 0.4s var(--ease-out);
+}
+
+.cursor-ring.is-hover {
+  width: 58px;
+  height: 58px;
+  background: rgba(255, 106, 61, 0.08);
+  border-color: rgba(255, 106, 61, 0.6);
+}
+
+/* Form fields keep the native text caret */
+.cursor-ring.is-text {
+  opacity: 0 !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .has-custom-cursor,
+  .has-custom-cursor a,
+  .has-custom-cursor button,
+  .has-custom-cursor label,
+  .has-custom-cursor [role='tab'] {
+    cursor: none;
+  }
+}
+
+.cursor-ring.is-down {
+  width: 26px;
+  height: 26px;
+}

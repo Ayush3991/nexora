@@ -1,0 +1,85 @@
+.testimonials {
+  padding-block: clamp(3rem, 6vw, 5rem);
+}
+
+.testimonials__soon {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-l);
+  overflow: hidden;
+}
+
+.testimonials__soon > div {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 40rem;
+}
+
+.testimonials__quote {
+  font-family: var(--font-serif);
+  font-size: 7rem;
+  line-height: 0.6;
+  color: var(--accent);
+  height: 3rem;
+}
+
+.testimonials__soon .link-arrow {
+  justify-self: start;
+}
+
+@media (min-width: 768px) {
+  .testimonials__soon {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 2.5rem;
+  }
+
+  .testimonials__quote {
+    height: auto;
+  }
+}
+
+.testimonials__title {
+  margin: 1rem 0 3rem;
+}
+
+.testimonials__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .testimonials__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.testimonial {
+  display: grid;
+  gap: 1.25rem;
+  padding: 2rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+}
+
+.testimonial svg {
+  color: var(--accent);
+}
+
+.testimonial blockquote {
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+
+.testimonial figcaption {
+  display: grid;
+  font-size: 0.9rem;
+}
+
+.testimonial figcaption span {
+  color: var(--text-2);
+}

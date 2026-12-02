@@ -1,0 +1,214 @@
+.services .section-head__title {
+  max-width: 20ch;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.svc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding: clamp(1.4rem, 1rem + 1.2vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  overflow: hidden;
+  transition: border-color 0.5s var(--ease-out), background-color 0.5s var(--ease-out);
+}
+
+.svc:hover {
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+}
+
+.svc__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.svc__num {
+  color: var(--text-3);
+}
+
+.svc__icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  color: var(--accent);
+  transition: background-color 0.4s, color 0.4s, transform 0.6s var(--ease-out);
+}
+
+.svc:hover .svc__icon {
+  background: var(--accent);
+  color: var(--accent-ink);
+  transform: rotate(-12deg);
+}
+
+.svc__visual {
+  flex: 1;
+  min-height: 180px;
+}
+
+.svc__body {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.svc__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.svc__summary {
+  max-width: 46ch;
+  color: var(--text-2);
+}
+
+.svc__caps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+
+.svc__caps li {
+  padding: 0.28rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: var(--text-2);
+}
+
+.svc__cta {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+
+/* Restaurant — light paper card, the commercial hero of the grid */
+.svc--restaurant {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: transparent;
+  --line: rgba(13, 14, 16, 0.12);
+  --line-strong: rgba(13, 14, 16, 0.2);
+  --text-2: #4a4d52;
+  --text-3: #63676d;
+}
+
+.svc--restaurant:hover {
+  background: #f5f3ef;
+  border-color: transparent;
+}
+
+.svc--restaurant .svc__cta {
+  color: var(--ink);
+}
+
+.svc--restaurant .svc__icon {
+  color: #c8441a;
+}
+
+.svc--restaurant .svc__visual {
+  min-height: 250px;
+}
+
+/* Apps — accent-tinted engineering card */
+.svc--apps {
+  background:
+    radial-gradient(80% 120% at 100% 0%, rgba(255, 106, 61, 0.14), transparent 60%),
+    var(--surface);
+}
+
+@media (min-width: 768px) {
+  .services__grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .svc--websites,
+  .svc--apps {
+    grid-column: span 6;
+  }
+
+  .svc--restaurant {
+    grid-column: span 6;
+  }
+
+  .svc--whatsapp,
+  .svc--automation {
+    grid-column: span 3;
+  }
+
+  .svc--events {
+    grid-column: span 6;
+  }
+
+  .svc--wide,
+  .svc--events {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    column-gap: 2.5rem;
+  }
+
+  .svc--wide .svc__top,
+  .svc--events .svc__top {
+    grid-column: 1 / -1;
+  }
+
+  .svc--wide .svc__visual,
+  .svc--events .svc__visual {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .svc--wide .svc__body,
+  .svc--events .svc__body {
+    grid-column: 1;
+    grid-row: 2;
+    align-content: end;
+  }
+}
+
+@media (min-width: 1024px) {
+  .services__grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .svc--websites {
+    grid-column: 1 / span 7;
+  }
+
+  .svc--restaurant {
+    grid-column: 8 / span 5;
+    grid-row: span 2;
+  }
+
+  .svc--whatsapp {
+    grid-column: 1 / span 4;
+  }
+
+  .svc--automation {
+    grid-column: 5 / span 3;
+  }
+
+  .svc--events {
+    grid-column: 1 / span 5;
+    display: flex;
+  }
+
+  .svc--apps {
+    grid-column: 6 / span 7;
+  }
+}

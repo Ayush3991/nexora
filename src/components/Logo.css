@@ -1,0 +1,36 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text);
+  line-height: 1;
+}
+
+.logo__word {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: 0.2em;
+  /* optical correction for the trailing tracking */
+  margin-right: -0.2em;
+}
+
+.logo-mark {
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.logo-mark path {
+  transition: stroke-dashoffset 0.8s var(--ease-out);
+}
+
+.logo-mark__node {
+  fill: var(--accent);
+  transform-origin: 23px 8.4px;
+  transition: transform 0.5s var(--ease-out);
+}
+
+a:hover .logo-mark__node,
+a:focus-visible .logo-mark__node {
+  transform: translate(1.5px, -1.5px);
+}

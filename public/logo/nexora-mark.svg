@@ -1,0 +1,5 @@
+<!-- NEXORA temporary mark. Replace this file (and src/components/Logo.jsx) with the final logo. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32" fill="none">
+  <path d="M9 23V9l14 14v-9" stroke="#0a0b0d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="23" cy="8.4" r="2.6" fill="#ff6a3d"/>
+</svg>

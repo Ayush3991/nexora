@@ -1,0 +1,458 @@
+.pp {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-size: 0.72rem;
+}
+
+.pp--image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* --- Menu --------------------------------------------------------------- */
+
+.pp--menu {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(60% 70% at 50% 40%, rgba(255, 106, 61, 0.35), transparent 70%), #2a1a12;
+}
+
+.pp-phone {
+  display: grid;
+  gap: 8px;
+  width: 46%;
+  min-width: 170px;
+  padding: 16px 14px;
+  border-radius: 24px;
+  background: #faf8f4;
+  color: var(--ink);
+  box-shadow: 0 40px 60px -20px rgba(0, 0, 0, 0.6), 0 0 0 6px #121316;
+  transform: translateY(12%) rotate(-3deg);
+}
+
+.pp-phone__venue {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+}
+
+.pp-phone__tabs {
+  display: flex;
+  gap: 4px;
+}
+
+.pp-phone__tabs em,
+.pp-phone__tabs span {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #efebe4;
+  font-style: normal;
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+
+.pp-phone__tabs em {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.pp-phone__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.pp-phone__row i {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+}
+
+.pp-phone__row span {
+  flex: 1;
+}
+
+.pp-phone__cta {
+  margin-top: 4px;
+  padding: 7px;
+  border-radius: 999px;
+  background: #1f8f55;
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+
+.pp-menu__qr {
+  position: absolute;
+  right: 9%;
+  top: 14%;
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  transform: rotate(6deg);
+}
+
+.pp-menu__qr span {
+  width: 52px;
+  height: 52px;
+  background:
+    conic-gradient(from 90deg at 2px 2px, transparent 90deg, var(--ink) 0) 0 0 / 8px 8px,
+    var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 4px;
+}
+
+/* --- Websites ----------------------------------------------------------- */
+
+.pp--cafe,
+.pp--business {
+  display: grid;
+  place-items: end center;
+  padding: 8% 8% 0;
+}
+
+.pp--cafe {
+  background: linear-gradient(160deg, #d9c3a5, #b88a5c);
+}
+
+.pp--business {
+  background: linear-gradient(160deg, #2b3440, #151a21);
+}
+
+.pp-site {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  height: 92%;
+  padding: 16px 20px;
+  border-radius: 14px 14px 0 0;
+  background: #f7f1e8;
+  color: #2c1d12;
+  box-shadow: 0 -20px 60px -20px rgba(0, 0, 0, 0.35);
+  align-content: start;
+}
+
+.pp-site nav {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.66rem;
+}
+
+.pp-site nav span {
+  opacity: 0.6;
+}
+
+.pp-site h5 {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 0.8rem + 1.4vw, 1.9rem);
+  font-weight: 650;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.pp-site h5 em {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
+
+.pp-site__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pp-site__btn {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #2c1d12;
+  color: #f7f1e8;
+  font-weight: 600;
+}
+
+.pp-site__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  opacity: 0.7;
+}
+
+.pp-cafe__art {
+  position: absolute;
+  right: 20px;
+  bottom: 18px;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  color: #b88a5c;
+}
+
+.pp-site--dark {
+  background: #0f1318;
+  color: #e9edf2;
+}
+
+.pp-biz__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.pp-biz__grid span {
+  padding: 18px 8px 8px;
+  border-radius: 8px;
+  background: #1a212a;
+  font-weight: 600;
+  font-size: 0.62rem;
+}
+
+.pp-biz__form {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.pp-biz__form i {
+  flex: 1;
+  height: 22px;
+  border-radius: 6px;
+  background: #1a212a;
+}
+
+.pp-biz__form b {
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 0.62rem;
+}
+
+/* --- Event -------------------------------------------------------------- */
+
+.pp--event {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 10px;
+  padding: 10%;
+  background:
+    radial-gradient(70% 80% at 100% 0%, rgba(255, 106, 61, 0.55), transparent 60%),
+    radial-gradient(60% 70% at 0% 100%, rgba(110, 130, 255, 0.35), transparent 60%),
+    #101116;
+}
+
+.pp-event__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-strong);
+}
+
+.pp--event h5 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 1rem + 2.6vw, 3rem);
+  font-weight: 650;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.pp--event h5 em {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
+
+.pp-event__count {
+  display: flex;
+  gap: 6px;
+}
+
+.pp-event__count span {
+  padding: 6px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.pp-event__btn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 650;
+}
+
+/* --- Game --------------------------------------------------------------- */
+
+.pp--game {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 8%;
+  padding: 10%;
+  background: linear-gradient(135deg, #1b1035, #0f0f16 60%);
+}
+
+.pp-game__field {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  aspect-ratio: 1;
+}
+
+.pp-game__field span {
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pp-game__field .is-hot {
+  background: var(--accent);
+  box-shadow: 0 0 24px rgba(255, 106, 61, 0.6);
+  animation: pp-pop 2.4s var(--ease-in-out) infinite;
+}
+
+.pp-game__field .is-hot:nth-child(8) {
+  animation-delay: 0.6s;
+}
+
+.pp-game__field .is-hot:nth-child(10) {
+  animation-delay: 1.2s;
+}
+
+.pp-game__field .is-hot:nth-child(15) {
+  animation-delay: 1.8s;
+}
+
+@keyframes pp-pop {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.85);
+  }
+}
+
+.pp-game__board {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.pp-game__board p {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #f2c14e;
+  font-weight: 600;
+}
+
+.pp-game__board div {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+}
+
+.pp-game__board .is-you {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+/* --- Dashboard ---------------------------------------------------------- */
+
+.pp--dash {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  padding: 8% 0 0 8%;
+  background: linear-gradient(160deg, #1b1f26, #0d0f12);
+}
+
+.pp--dash aside {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 14px;
+  padding-top: 14px;
+  border-radius: 14px 0 0 0;
+  background: #0b0c0f;
+  color: var(--text);
+}
+
+.pp--dash aside i {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  background: var(--surface-3);
+}
+
+.pp-dash__main {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 12px;
+  padding: 14px;
+  background: #13161b;
+}
+
+.pp-dash__kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.pp-dash__kpis span {
+  display: grid;
+  gap: 2px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #1b1f26;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+.pp-dash__kpis small {
+  font-family: var(--font-body);
+  font-size: 0.6rem;
+  font-weight: 500;
+  color: var(--text-3);
+}
+
+.pp-dash__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  min-height: 90px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #1b1f26;
+}
+
+.pp-dash__bars span {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  background: var(--surface-3);
+}
+
+.pp-dash__bars span:nth-child(6) {
+  background: var(--accent);
+}

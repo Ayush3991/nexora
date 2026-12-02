@@ -1,0 +1,9 @@
+<!-- NEXORA temporary logo for light backgrounds. Text uses Inter Tight with system fallbacks;
+     convert the text to outlines in a design tool for the final version. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="40" viewBox="0 0 220 40" fill="none">
+  <g transform="translate(2 4)">
+    <path d="M9 23V9l14 14v-9" stroke="#0a0b0d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="23" cy="8.4" r="2.6" fill="#ff6a3d"/>
+  </g>
+  <text x="44" y="27" fill="#0a0b0d" font-family="'Inter Tight', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="650" letter-spacing="3.6">NEXORA</text>
+</svg>

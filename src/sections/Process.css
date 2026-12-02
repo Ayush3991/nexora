@@ -1,0 +1,136 @@
+.process {
+  border-top: 1px solid var(--line);
+}
+
+.process__grid {
+  display: grid;
+  gap: 3.5rem;
+}
+
+.process__sticky {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.process__sticky .h2 {
+  max-width: 12ch;
+}
+
+.process__sticky .lead {
+  max-width: 30rem;
+}
+
+.process__track {
+  position: relative;
+}
+
+.process__steps {
+  display: grid;
+  padding-left: 2.5rem;
+}
+
+.process__rail {
+  position: absolute;
+  left: 7px;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  width: 1px;
+  background: var(--line-strong);
+}
+
+.process__rail-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  transform-origin: top;
+  transform: scaleY(0);
+}
+
+.process__step {
+  position: relative;
+  display: grid;
+  gap: 0.9rem;
+  padding-block: 0 clamp(3rem, 6vw, 5.5rem);
+}
+
+.process__step:last-child {
+  padding-bottom: 0;
+}
+
+.process__dot {
+  position: absolute;
+  left: calc(-2.5rem + 2px);
+  top: 0.45rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  transition: background-color 0.4s, border-color 0.4s, box-shadow 0.4s;
+}
+
+.process__step.is-active .process__dot {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 6px var(--accent-soft);
+}
+
+.process__num {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+}
+
+.process__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 1.4rem + 4vw, 4.75rem);
+  font-weight: 600;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  color: var(--text-3);
+  transition: color 0.5s var(--ease-out);
+}
+
+.process__step.is-active .process__title {
+  color: var(--text);
+}
+
+.process__text {
+  max-width: 34rem;
+  color: var(--text-2);
+  font-size: 1.05rem;
+}
+
+.process__points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.process__points li {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--text-2);
+}
+
+@media (min-width: 1024px) {
+  .process__grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 4rem;
+  }
+
+  .process__sticky {
+    position: sticky;
+    top: calc(var(--nav-h) + 3rem);
+  }
+}
+
+/* No-JS / reduced-motion safety: titles remain readable */
+@media (prefers-reduced-motion: reduce) {
+  .process__title {
+    color: var(--text);
+  }
+}
