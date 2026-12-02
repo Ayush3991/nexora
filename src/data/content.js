@@ -90,26 +90,25 @@ export const technologies = [
 ]
 
 /**
- * Pricing — TODO: confirm "startingFrom" values before launch.
- * Set startingFrom to null to show "Custom quote" instead.
+ * Pricing — "starting from" values. Set startingFrom to null to show "Custom quote" instead.
  */
 export const pricing = [
   {
     title: 'Websites',
-    startingFrom: '₹24,999',
+    startingFrom: '₹10,000',
     description: 'Business, cafe, portfolio and landing page websites.',
     includes: ['Custom design', 'Mobile-first build', 'Basic SEO setup', 'Contact & WhatsApp CTAs'],
   },
   {
     title: 'Restaurant Solutions',
-    startingFrom: '₹9,999',
+    startingFrom: '₹5,000',
     description: 'Digital menus, QR ordering, reservations and review QR.',
     includes: ['Interactive QR menu', 'Easy menu updates', 'WhatsApp ordering', 'Printable QR set'],
     highlight: true,
   },
   {
     title: 'Business Solutions',
-    startingFrom: '₹39,999',
+    startingFrom: '₹20,000',
     description: 'Enquiry systems, booking flows, dashboards and automation.',
     includes: ['Workflow mapping', 'Admin dashboard', 'Integrations', 'Team handover'],
   },

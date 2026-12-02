@@ -22,12 +22,11 @@ const brand = {
   siteUrl: 'https://www.nexora.studio',
 
   contact: {
-    // TODO: replace with the real studio email
-    email: 'hello@nexora.studio',
-    // TODO: replace with the real WhatsApp number — digits only, with country code
-    whatsappNumber: '910000000000',
+    email: 'nexora@gmail.com',
+    // WhatsApp number — digits only, with country code
+    whatsappNumber: '916301913991',
     // How the number is displayed on the site
-    whatsappDisplay: '+91 00000 00000',
+    whatsappDisplay: '+91 63019 13991',
     whatsappGreeting: 'Hi NEXORA, I would like to talk about a project.',
     availability: 'Currently accepting new projects',
     responseNote: 'We reply to every enquiry personally.',
@@ -73,8 +72,8 @@ const brand = {
     'Custom Web App',
     'Other',
   ],
-  // TODO: adjust budget ranges / currency to suit your market
-  budgetRanges: ['Under ₹25k', '₹25k – ₹75k', '₹75k – ₹2L', '₹2L+', 'Not sure yet'],
+  // Budget ranges shown in the enquiry form
+  budgetRanges: ['Under ₹10k', '₹10k – ₹25k', '₹25k – ₹50k', '₹50k – ₹1L', '₹1L+', 'Not sure yet'],
 
   form: {
     // Paste a Formspree endpoint (https://formspree.io/f/xxxx) or your own API URL.
